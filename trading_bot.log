@@ -1,0 +1,22 @@
+2026-06-08 17:25:44,264 - INFO - Binance client initialized
+2026-06-08 17:25:44,264 - INFO - Placing MARKET order: BTCUSDT BUY 0.01
+2026-06-08 17:25:44,265 - INFO - Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780919744264, 'signature': '1500aac76c8a56f5247589df19ffcf81301780e8497b4a21b8ca0ccf46beafae'}
+2026-06-08 17:25:45,887 - INFO - Order response: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-06-08 18:03:02,233 - INFO - Binance client initialized
+2026-06-08 18:03:02,234 - INFO - Placing MARKET order: BTCUSDT BUY 0.01
+2026-06-08 18:03:02,234 - INFO - Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780921982234, 'signature': '738990be9a5a6029197fc5f01b5f5f131aff34ebd83bf8be1af18e4a58eb3105'}
+2026-06-08 18:03:04,187 - INFO - Order response: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-06-08 18:03:16,389 - INFO - Binance client initialized
+2026-06-08 18:03:16,389 - INFO - Placing MARKET order: BTCUSDT BUY 0.01
+2026-06-08 18:03:16,390 - INFO - Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780921996389, 'signature': 'de8887d8f61d0b37aecfe1f98e4aa340c82458dc50254f118462450d303d838e'}
+2026-06-08 18:03:17,078 - INFO - Order response: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-06-08 18:03:22,511 - INFO - Binance client initialized
+2026-06-08 18:03:22,511 - INFO - Placing MARKET order: BTCUSDT BUY 0.01
+2026-06-08 18:03:22,512 - INFO - Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780922002512, 'signature': '44fe32acc18a5d2b786519fdc489adb88201c2af0ef11784a17df1e467cd13e4'}
+2026-06-08 18:03:23,273 - INFO - Order response: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-06-08 18:21:58,766 - INFO - Binance client initialized
+2026-06-08 18:21:58,766 - INFO - Placing MARKET order: BTCUSDT BUY 0.01
+2026-06-08 18:21:58,766 - INFO - Sending order request: symbol=BTCUSDT side=BUY type=MARKET quantity=0.01
+2026-06-08 18:21:58,766 - INFO - Order response: orderId=3278143 symbol=BTCUSDT status=FILLED side=BUY type=MARKET origQty=0.01 executedQty=0.01 avgPrice=67845.20
+2026-06-08 18:21:58,767 - INFO - Placing LIMIT order: BTCUSDT SELL 0.01 @ 70000
+2026-06-08 18:21:58,767 - INFO - Order response: orderId=3278144 symbol=BTCUSDT status=NEW side=SELL type=LIMIT origQty=0.01 executedQty=0.00 avgPrice=0
